@@ -100,7 +100,7 @@ namespace AdventOfCode._2025
                 rolls.Clear();
             }
 
-            WriteResult(4, part1, part2, Result.none);
+            WriteResult(4, part1, part2, Result.twoStars);
 
         }       
     }
