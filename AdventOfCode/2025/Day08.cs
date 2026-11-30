@@ -30,7 +30,7 @@ namespace AdventOfCode._2025
             List<List<int>> circuits = new List<List<int>>();
 
             double lastDistance = 0;
-            for (int a = 0; a < 1000000; a++)
+            for (int a = 0; a < 1_000_000; a++)
             {
                 double min = double.MaxValue;
 
@@ -98,6 +98,9 @@ namespace AdventOfCode._2025
                         }
                         added = true;
                     }
+
+                    if (added)
+                        break;
                     
                 }
 
@@ -108,14 +111,19 @@ namespace AdventOfCode._2025
                     x.Add(to);
                     circuits.Add(x);
                 }
-
-                if (circuits.Count == 1 && circuits[0].Count == list.Count) {
+                else if (circuits.Count == 1 && circuits[0].Count == list.Count)
+                {
                     part2 = list[from].x * list[to].x;
                     break;
                 }
 
+                if (a == 999)
+                {
+                    part1 = circuits.OrderByDescending(x => x.Count).Take(3).Select(x => x.Count).Aggregate(1, (acc, next) => acc * next);
+                }
+
             }
-            part1 = circuits.OrderByDescending(x => x.Count).Take(3).Select(x => x.Count).Aggregate(1, (acc, next) => acc * next);
+            
 
             WriteResult(8, part1, part2, Result.twoStars);
 
