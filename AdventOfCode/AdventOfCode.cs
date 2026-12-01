@@ -21,6 +21,7 @@ namespace AdventOfCode
             Console.ForegroundColor = ConsoleColor.Green;
             Console.WriteLine(Environment.NewLine + "[2026]");
             Console.ForegroundColor = ConsoleColor.White;
+            new _2026.Day02().Solve();
             new _2026.Day01().Solve();
 
             Console.ReadLine();
