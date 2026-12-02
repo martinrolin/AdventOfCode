@@ -386,6 +386,9 @@
     <None Update="Input\2025\day01.txt">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
+    <None Update="Input\2026\day03.txt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
     <None Update="Input\2026\day02.txt">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </None>
